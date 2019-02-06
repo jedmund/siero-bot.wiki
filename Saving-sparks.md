@@ -7,7 +7,7 @@ $spark add 1 ticket
 $spark remove 2 tentickets
 ```
 
-These are the commands for saving your spark. You can also access the commands any time in Discord with `$spark help`.********
+These are the commands for saving your spark. You can also access the commands any time in Discord with `$spark help`.
 ```
 $spark status
 
