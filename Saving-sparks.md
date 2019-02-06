@@ -1,4 +1,3 @@
-# Saving sparks
 Siero can help you save your sparks.
 
 When using write commands, you must specify a `currency`. The `currency` argument accepts both singular and pluralized nouns.
