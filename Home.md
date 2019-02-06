@@ -1,4 +1,4 @@
 Welcome to the siero-bot wiki!
 
 ## Functions
-* [Spark]()
+* [Saving sparks](https://github.com/jedmund/siero-bot/wiki/Saving-sparks)
