@@ -67,7 +67,7 @@ package install
 ```
 
 Finally, we have to fill out our environment variables in `.env`
-```
+```ini
 # This tells the bot to connect to the database with development credentials
 NODE_ENV = development
 
