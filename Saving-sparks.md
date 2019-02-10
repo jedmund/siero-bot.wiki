@@ -1,5 +1,8 @@
 Siero can help you save your sparks.
 
+You can always access help in Discord with `$spark help`.
+
+### Currency
 When using write commands, you must specify a `currency`. The `currency` argument accepts both singular and pluralized nouns.
 ```
 $spark set 100 crystals
@@ -7,17 +10,46 @@ $spark add 1 ticket
 $spark remove 2 tentickets
 ```
 
-These are the commands for saving your spark. You can also access the commands any time in Discord with `$spark help`.
-```
+### Commands
+Siero provides a variety of ways to interact with your spark.
+
+See the current status of your spark
+```ruby
 $spark status
+```
 
-$spark set {amount} {currency}
+Set an amount of a single currency
+```ruby
+$spark set <amount> <currency>
 
-$spark add {amount} {currency}
-$spark save {amount} {currency}
+# Example
+$spark set 100 crystals
+```
 
-$spark remove {amount} {currency}
-$spark spend {amount} {currency}
+Add an amount of a single currency to your total
+```ruby
+# Both of these work!
+$spark add <amount> <currency>
+$spark save <amount> <currency>
 
-$spark quicksave {crystals} {tickets} {tentickets}
+# Example
+$spark save 100 crystals
+```
+
+Remove an amount of a single currency from your total
+```ruby
+# Both of these work!
+$spark remove <amount> <currency>
+$spark spend <amount> <currency>
+
+# Example
+$spark spend 100 crystals
+```
+
+Quickly set amounts for all currencies
+```ruby
+$spark quicksave <crystals> <tickets> <tentickets>
+
+# Example
+$spark quicksave 45200 78 2
 ```
