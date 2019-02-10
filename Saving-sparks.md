@@ -6,7 +6,7 @@ You can always access help in Discord with `$spark help`.
 This guide uses `$spark`, but Siero will also listen if you use `$s`.
 
 ### Currency
-When using write commands, you must specify a `currency`. The `currency` argument accepts both singular and pluralized nouns.
+When using Siero's spark commands to record your progress, you must specify a `currency`. The `currency` argument accepts both singular and pluralized nouns.
 ```
 $spark set 100 crystals
 $spark add 1 ticket
