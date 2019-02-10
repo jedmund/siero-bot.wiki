@@ -1,7 +1,7 @@
 Welcome!!! Leave it to Siero to help your crew with their Granblue needs!
 
 ## Installing Siero
-* [For development]https://github.com/jedmund/siero-bot/wiki/For-development)
+* [For development](https://github.com/jedmund/siero-bot/wiki/For-development)
 * [For production](https://github.com/jedmund/siero-bot/wiki/For-production)
 
 ## Using Siero
