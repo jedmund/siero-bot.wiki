@@ -2,6 +2,9 @@ Siero can help you save your sparks.
 
 You can always access help in Discord with `$spark help`.
 
+### Shorthand
+This guide uses `$spark`, but Siero will also listen if you use `$s`.
+
 ### Currency
 When using write commands, you must specify a `currency`. The `currency` argument accepts both singular and pluralized nouns.
 ```
