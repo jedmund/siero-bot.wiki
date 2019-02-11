@@ -44,7 +44,7 @@ CREATE DATABASE siero_bot;
 Now, we're going to create the tables on our new database.
 ```bash
 # Before executing, make sure you've pointed your Terminal to the place you cloned this repo
-psql -d siero_bot -a -f startup.pgsql
+psql -d siero_bot -a -f resources/startup.pgsql
 ```
 
 Finally, we'll import all of the gacha items into the database.
@@ -52,7 +52,7 @@ Finally, we'll import all of the gacha items into the database.
 # Enter the interactive Postgres terminal
 psql
 
-# Import all of the items from gacha.csv to the database
+# Import all of the items from resources/gacha.csv to the database
 # Make sure to replace <path_to_csv> with the absolute path on your machine!
 COPY gacha(name, rarity, item_type, recruits, premium, flash, legend, valentine, summer, halloween, holiday) FROM <path_to_csv> DELIMITER ',' CSV HEADER;
 
