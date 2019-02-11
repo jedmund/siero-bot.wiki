@@ -1,1 +1,53 @@
-placeholder
+### Siero can help you express your innermost emotions.
+
+And by that, we mean you can use Granblue Fantasy's built-in stickers via Siero. You can always access the list of stickers in Discord with `$sticker help`.
+
+### Usage
+There are three syntaxes you can use for stickers:
+```ruby
+$sticker <alias>
+$ss <alias>
+:<alias>:
+```
+Just replace `<alias>` with the name of the sticker you'd like to use!
+
+### Available stickers
+These are the currently available stickers. If there's a sticker you'd like to see, feel free to submit a pull request!
+
+| Sticker | Alias |
+|---------|-------|
+|![amazing](https://gbf.wiki/images/7/74/Stamp37.png)|`amazing`|
+|![cagTeehee](https://gbf.wiki/images/0/08/Stamp142.png)|`cagTeehee`|
+|![charlottaNo](https://gbf.wiki/images/8/81/Stamp111.png)|`charlottaNo`|
+|![chloeQt](https://gbf.wiki/images/b/bd/Stamp169.png)|`chloeQt`|
+|![clarisseCutie](https://gbf.wiki/images/0/03/Stamp148.png)|`clarisseCutie`|
+|![granGives](https://gbf.wiki/images/2/2b/Stamp8.png)|`granGives`|
+|![katalinaPlz](https://gbf.wiki/images/e/e5/Stamp97.png)|`katalinaPlz`|
+|![lunaluGhost](https://gbf.wiki/images/f/f3/Stamp218.png)|`lunaluGhost`|
+|![lyriaChomp](https://gbf.wiki/images/c/cf/Stamp83.png)|`lyriaChomp`|
+|![lyriaHelp](https://gbf.wiki/images/6/6c/Stamp46.png)|`lyriaHelp`|
+|![lyriaHi](https://gbf.wiki/images/4/4d/Stamp41.png)|`lyriaHi`|
+|![lyriaHurray](https://gbf.wiki/images/d/dc/Stamp2.png)|`lyriaHurray`|
+|![lyriaOk](https://gbf.wiki/images/a/ab/Stamp44.png)|`lyriaOk`|
+|![lyriaSorry](https://gbf.wiki/images/0/0f/Stamp17.png)|`lyriaSorry`|
+|![lyriaUntz](https://gbf.wiki/images/a/a5/Stamp161.png)|`lyriaUntz`|
+|![lyriaYummy](https://gbf.wiki/images/0/0c/Stamp99.png)|`lyriaYummy`|
+|![meteraBad](https://gbf.wiki/images/3/36/Stamp112.png)|`meteraBad`|
+|![ohNo](https://gbf.wiki/images/6/69/Stamp89.png)|`ohNo`|
+|![percyLaugh](https://gbf.wiki/images/6/65/Stamp201.png)|`percyLaugh`|
+|![percyWombo](https://gbf.wiki/images/7/70/Stamp216.png)|`percyWombo`|
+|![rackamWobble](https://gbf.wiki/images/e/e4/Stamp90.png)|`rackamWobble`|
+|![sagAmazing](https://gbf.wiki/images/7/79/Stamp204.png)|`sagAmazing`|
+|![siegDaikon](https://gbf.wiki/images/b/b1/Stamp69.png)|`siegDaikon`|
+|![sieroAbout](https://gbf.wiki/images/c/c3/Stamp77.png)|`sieroAbout`|
+|![sieroHello](https://gbf.wiki/images/0/05/Stamp45.png)|`sieroHello`|
+|![sieroPffft](https://gbf.wiki/images/f/fc/Stamp103.png)|`sieroPffft`|
+|![sieroStare](https://gbf.wiki/images/0/0a/Stamp102.png)|`sieroStare`|
+|![socieBully](https://gbf.wiki/images/7/7a/Stamp74.png)|`socieBully`|
+|![suteraFail](https://gbf.wiki/images/8/8c/Stamp113.png)|`suteraFail`|
+|![ten](https://gbf.wiki/images/b/b0/Stamp115.png)|`ten`|
+|![vyrnHeyo](https://gbf.wiki/images/9/9f/Stamp110.png)|`vyrnHeyo`|
+|![vyrnShoobity](https://gbf.wiki/images/f/fb/Stamp162.png)|`vyrnShoobity`|
+|![vyrnZzz](https://gbf.wiki/images/7/7c/Stamp79.png)|`vyrnZzz`|
+|![zetaWhat](https://gbf.wiki/images/3/3a/Stamp118.png)|`zetaWhat`|
+|![wei](https://gbf.wiki/images/b/b6/Stamp128.png)|`wei`|
