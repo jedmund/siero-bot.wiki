@@ -1,4 +1,4 @@
-Siero can help you save your sparks.
+### Siero can help you save your sparks.
 
 You can always access help in Discord with `$spark help`.
 
