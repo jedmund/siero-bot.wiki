@@ -1,4 +1,4 @@
-Siero can help you suppress your gambling addiction.
+### Siero can help you suppress your gambling addiction.
 
 You can always access help in Discord with `$gacha help`.
 
