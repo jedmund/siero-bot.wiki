@@ -7,7 +7,7 @@ This guide uses `$spark`, but Siero will also listen if you use `$s`.
 
 ### Currency
 When using Siero's spark commands to record your progress, you must specify a `currency`. The `currency` argument accepts both singular and pluralized nouns.
-```
+```ruby
 $spark set 100 crystals
 $spark add 1 ticket
 $spark remove 2 tentickets
