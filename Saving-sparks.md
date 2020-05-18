@@ -13,6 +13,22 @@ $spark add 1 ticket
 $spark remove 2 tentickets
 ```
 
+### Spark Target
+
+Set a target for your spark
+```ruby
+$spark target set <item>
+
+# Example
+$spark target set Ixaba
+$spark target set Sturm (Grand)
+```
+
+Check your spark target
+```ruby
+$spark target
+```
+
 ### Commands
 Siero provides a variety of ways to interact with your spark.
 
@@ -55,18 +71,4 @@ $spark quicksave <crystals> <tickets> <tentickets>
 
 # Example
 $spark quicksave 45200 78 2
-```
-
-Set a target for your spark
-```ruby
-$spark target set <item>
-
-# Exmaple
-$spark target set Ixaba
-$spark target set Sturm (Grand)
-```
-
-Check your spark target
-```ruby
-$spark target
 ```
