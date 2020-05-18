@@ -23,6 +23,14 @@ A spark (30 10-part Premium Gala draws)
 $gacha spark
 ```
 
+Pull until you get a target item
+```ruby
+$gacha until <item>
+
+# Example
+$gacha until Belial
+```
+
 ### Galas and Seasons
 When using Siero's gacha commands, you can add a **gala** and/or a **season**.
 
@@ -55,4 +63,40 @@ $gacha ten premium summer
 # Fun fact: These combinations never happen in the real game!
 $gacha spark flash halloween
 $gacha spark legend holiday
+```
+
+### Rate-ups
+You can set rate-ups for the gacha rolls that you perform to more accurately simulate Granblue Fantasy's gacha system.
+
+Rate-ups only affect your rolls. Other members of your server will need to set their own rate-ups or copy yours.
+
+The rate-up system will only evaluate the units that appear in the gala or season applied when a roll command is used. For example, if you have a rate-up for Sturm (Flash Gala) and Reinhardtzar (Legend Gala), and use `$gacha spark flash`, Reinhardtzar will not appear and his rate will not be calculated when determining final item rates.
+
+Checking your rate-up
+```ruby
+$gacha rateup check
+```
+
+Setting your rate-up
+```ruby
+$gacha rateup set <item> <rate>, [...]
+
+# Example
+$gacha rateup set Pholia (Grand) 0.3
+$gacha rateup set Pholia (Grand) 0.3, Cain (Grand) 0.3
+```
+
+Clearing your rate-up
+```ruby
+$gacha rateup clear
+$gacha rateup reset
+```
+
+Copying another member's rate-up 
+Note: You must mention the user you're copying from
+```ruby
+$gacha rateup copy <@user>
+
+# Example
+$gacha rateup copy @jedmund
 ```
