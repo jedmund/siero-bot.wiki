@@ -56,3 +56,17 @@ $spark quicksave <crystals> <tickets> <tentickets>
 # Example
 $spark quicksave 45200 78 2
 ```
+
+Set a target for your spark
+```ruby
+$spark target set <item>
+
+# Exmaple
+$spark target set Ixaba
+$spark target set Sturm (Grand)
+```
+
+Check your spark target
+```ruby
+$spark target
+```
