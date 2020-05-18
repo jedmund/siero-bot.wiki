@@ -66,6 +66,7 @@ $spark target set <item>
 # Example
 $spark target set Ixaba
 $spark target set Sturm (Grand)
+$spark target set Alliah (Unreleased)
 ```
 
 Check your spark target
