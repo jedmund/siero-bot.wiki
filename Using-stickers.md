@@ -11,6 +11,16 @@ $ss <alias>
 ```
 Just replace `<alias>` with the name of the sticker you'd like to use!
 
+### Japanese stickers
+You can add `jp` to the sticker alias to use the Japanese version of the sticker
+
+### Usage
+```ruby
+$sticker <alias> jp
+$ss <alias> jp
+:jp<alias>:
+```
+
 ### Available stickers
 These are the currently available stickers. If there's a sticker you'd like to see, feel free to submit a pull request!
 
