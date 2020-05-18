@@ -21,8 +21,11 @@ These are the currently available stickers. If there's a sticker you'd like to s
 |![charlottaNo](https://gbf.wiki/images/8/81/Stamp111.png)|`charlottaNo`|![chloeQt](https://gbf.wiki/images/b/bd/Stamp169.png)|`chloeQt`|
 |![clarisseCutie](https://gbf.wiki/images/0/03/Stamp148.png)|`clarisseCutie`|![djeetaLook](https://gbf.wiki/images/b/be/Stamp133.png)|`djeetaLook`|
 |![ferryWhoa](https://gbf.wiki/images/c/c8/Stamp57.png)|`ferryWhoa`|![ferryYikes](https://gbf.wiki/images/a/af/Stamp73.png)|`ferryYikes`|
-|![granGives](https://gbf.wiki/images/2/2b/Stamp8.png)|`granGives`|
-|![katalinaPlz](https://gbf.wiki/images/e/e5/Stamp97.png)|`katalinaPlz`|
+|![granGives](https://gbf.wiki/images/2/2b/Stamp8.png)|`granGives`|![grimnir](https://gbf.wiki/images/f/f1/Stamp263.png)|`grimnir`|
+|![grimnirGreat](https://gbf.wiki/images/6/6a/Stamp275.png)|`grimnirGreat`|![katalinaPlz](https://gbf.wiki/images/e/e5/Stamp97.png)|`katalinaPlz`|
+|![jkPump](https://gbf.wiki/images/f/fd/Stamp242.png)|`jkPump`|![jkWakannai](https://gbf.wiki/images/c/cc/Stamp241.png)|`jkWakannai`|
+|![katPlz](https://gbf.wiki/images/e/e5/Stamp97.png)|`katPlz`|![katStare](https://gbf.wiki/images/9/9c/Stamp43.png)|`katStare`|
+|![leciaProblem](https://gbf.wiki/images/2/26/Stamp253.png)|`leciaProblem`|![legendOfRackam](https://gbf.wiki/images/4/4f/Stamp36.png)|`legendOfRackam`|
 |![lunaluGhost](https://gbf.wiki/images/f/f3/Stamp218.png)|`lunaluGhost`|
 |![lyriaChomp](https://gbf.wiki/images/c/cf/Stamp83.png)|`lyriaChomp`|
 |![lyriaHelp](https://gbf.wiki/images/6/6c/Stamp46.png)|`lyriaHelp`|
