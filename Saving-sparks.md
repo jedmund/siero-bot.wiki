@@ -67,7 +67,8 @@ $spark target set <item>
 $spark target set Ixaba
 $spark target set Sturm (Grand)
 
-# Use the keyword "(Unreleased)" to set units that haven't been released yet as your target
+# Use the keyword "(Unreleased)" to set units 
+# that haven't been released yet as your target
 $spark target set Alliah (Unreleased)
 ```
 
