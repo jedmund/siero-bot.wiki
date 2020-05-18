@@ -59,6 +59,8 @@ These are the currently available stickers. If there's a sticker you'd like to s
 |![yuelNope](https://gbf.wiki/images/b/b3/Stamp109.png)|`yuelNope`|![yuguChime](https://gbf.wiki/images/3/3f/Stamp180.png)|`yuguChime`|
 |![zetaWhat](https://gbf.wiki/images/3/3a/Stamp118.png)|`zetaWhat`|![wei](https://gbf.wiki/images/b/b6/Stamp128.png)|`wei`|
 
+| Sticker | Alias | Sticker | Alias |
+|---------|-------|---------|-------|
 |![amazing](https://gbf.wiki/images/7/74/Stamp37.png)|`amazing`|![at](https://gbf.wiki/images/2/28/Stamp11.png)|`at`|
 |![st](https://gbf.wiki/images/2/28/Stamp11.png)|`st`|![bigBonito](https://gbf.wiki/images/7/71/Stamp54.png)|`bigBonito`|
 |![cagTeehee](https://gbf.wiki/images/0/08/Stamp142.png)|`cagTeehee`|![charlottaNo](https://gbf.wiki/images/8/81/Stamp111.png)|`charlottaNo`|
