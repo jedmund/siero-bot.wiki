@@ -72,3 +72,15 @@ Check your spark target
 ```ruby
 $spark target
 ```
+
+### Leaderboard
+
+Show a leaderboard of the top savers in the past 14 days (Server-only)
+```ruby
+$spark leaderboard
+```
+
+Show a leaderboard of the lowest savers in the past 14 days (Server-only)
+```ruby
+$spark loserboard
+```
