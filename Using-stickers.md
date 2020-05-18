@@ -27,7 +27,6 @@ These are the currently available stickers. If there's a sticker you'd like to s
 | Sticker | Alias | Sticker | Alias |
 |---------|-------|---------|-------|
 |![amazing](https://gbf.wiki/images/7/74/Stamp37.png)|`amazing`|![`at` or `st`](https://gbf.wiki/images/2/28/Stamp11.png)|``at` or `st``|
-|![`at` or `st`](https://gbf.wiki/images/2/28/Stamp11.png)|``at` or `st``|
 |![bigBonito](https://gbf.wiki/images/7/71/Stamp54.png)|`bigBonito`|
 |![cagTeehee](https://gbf.wiki/images/0/08/Stamp142.png)|`cagTeehee`|![charlottaNo](https://gbf.wiki/images/8/81/Stamp111.png)|`charlottaNo`|
 |![chloeQt](https://gbf.wiki/images/b/bd/Stamp169.png)|`chloeQt`|![clarisseCutie](https://gbf.wiki/images/0/03/Stamp148.png)|`clarisseCutie`|
