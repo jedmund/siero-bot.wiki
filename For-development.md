@@ -78,7 +78,7 @@ In the OAuth2 tab, add the `bot` scope with `Manage Messages` permissions. Copy 
 Lastly, go back to the Bot tab and click to copy your bot's secret token; you will need it in the next step.
 
 ### Final setup
-Finally, we have to fill out our environment variables in `.env`
+Finally, we have to fill out our environment variables in `.env`. Create a `.env` file in the project root folder (`touch .env`) and add the following to the file:
 ```ini
 # This tells the bot to connect to the database with development credentials.
 NODE_ENV = development
