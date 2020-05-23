@@ -21,6 +21,11 @@ Next, we'll use Homebrew to install the aforementioned dependencies. Node.js wil
 brew install node postgresql
 ```
 
+Make sure you have the repository cloned. Then from the root folder, we're going to install all of the project's node dependencies
+```
+npm install
+```
+
 ### Setting up your database
 There's a few post-install steps for configuring your Postgres database.
 
@@ -52,6 +57,9 @@ Finally, we'll import all of the gacha items into the database.
 # Enter the interactive Postgres terminal
 psql
 
+# Connect to the newly created database
+/connect siero_bot
+
 # Import all of the items from resources/gacha.csv to the database
 # Make sure to replace <path_to_csv> with the absolute path on your machine!
 COPY gacha(name, rarity, item_type, recruits, premium, flash, legend, valentine, summer, halloween, holiday) FROM <path_to_csv> DELIMITER ',' CSV HEADER;
@@ -60,19 +68,22 @@ COPY gacha(name, rarity, item_type, recruits, premium, flash, legend, valentine,
 \q
 ```
 
-### Final setup
-Now, we're going to install all of the project's node dependencies
-```
-package install
-```
+### Get a test server goin'
+In order to test Siero, you need to [create a server](https://support.discord.com/hc/en-us/articles/204849977) to add her to.
 
+Next, you'll need to spin up your own Siero bot. [Start a Discord app](https://discordapp.com/developers/applications/me) and in the Bot tab, create a bot.
+
+In the OAuth2 tab, add the `bot` scope with `Manage Messages` permissions. Copy the generated URL into a browser window and select your test server to invite your new Siero into.
+
+Lastly, go back to the Bot tab and click to copy your bot's secret token; you will need it in the next step.
+
+### Final setup
 Finally, we have to fill out our environment variables in `.env`
 ```ini
-# This tells the bot to connect to the database with development credentials
+# This tells the bot to connect to the database with development credentials.
 NODE_ENV = development
 
-# This is your Discord bot's secret token.
-# You can get one from https://discordapp.com/developers/applications/me
+# This is your Discord bot's secret token, instructions above.
 DISCORD_SECRET = <your secret token>
 
 # This is your Postgres database information.
