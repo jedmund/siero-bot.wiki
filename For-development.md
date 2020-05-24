@@ -21,7 +21,7 @@ Next, we'll use Homebrew to install the aforementioned dependencies. Node.js wil
 brew install node postgresql
 ```
 
-Make sure you have the repository cloned. Then from the root folder, we're going to install all of the project's node dependencies
+Make sure you have the repository cloned. Then from the root folder, we're going to install all of the project's node dependencies. After installing, the JS files will go through the build process.
 ```
 npm install
 ```
@@ -95,8 +95,26 @@ PG_PASSWORD =
 ```
 
 ### Running Siero
-Finally, you can run Siero with [nodemon](https://nodemon.io).
-`nodemon` will automatically restart your bot when it detects changes, so you don't have to constantly stop and start the bot while you're working.
+Finally, you can run Siero with this handy npm script.
+```bash
+npm run start
 ```
-npx nodemon
+
+The command runs [nodemon](https://nodemon.io) alongside the [TypeScript compiler](https://www.typescriptlang.org/docs/handbook/compiler-options.html#using-the-cli) in watch mode. `nodemon` will automatically restart your bot when it detects changes, so you don't have to constantly stop and start the bot while you're working.
+
+### Available Scripts
+Here are some helpful npm scripts you can use in case something goes wrong.
+```bash
+# Clear the current build files and recompile when things are wonky.
+# Note: this also runs automatically after doing npm install.
+npm run build-ts
+
+# Start up your bot for development. The server will pick up changes on save.
+npm run start
+
+# Serve your bot with the current build files.
+npm run serve
+
+# Run tests.
+npm run test
 ```
