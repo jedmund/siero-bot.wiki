@@ -64,4 +64,4 @@ These are the currently available stickers. If there's a sticker you'd like to s
 |![yuelNope](https://gbf.wiki/images/b/b3/Stamp109.png)|`yuelNope`|![yuguChime](https://gbf.wiki/images/3/3f/Stamp180.png)|`yuguChime`|
 |![zetaWhat](https://gbf.wiki/images/3/3a/Stamp118.png)|`zetaWhat`|![wei](https://gbf.wiki/images/b/b6/Stamp128.png)|`wei`|
 
-Nier stickers were drawn by ![@konkitune803](https://twitter.com/konkitune803) on Twitter. ![1](https://twitter.com/konkitune803/status/1282268842052300800) ![2](https://twitter.com/konkitune803/status/1282269012194279425)
+Nier stickers were drawn by [@konkitune803](https://twitter.com/konkitune803) on Twitter. (Tweets: [1](https://twitter.com/konkitune803/status/1282268842052300800), [2](https://twitter.com/konkitune803/status/1282269012194279425))
